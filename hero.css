@@ -47,7 +47,7 @@
 .lx-prep .lx:not(.is-lit) .lx-disp{opacity:.1}
 .lx-prep .lx:not(.is-open) .lx-door{transform:none}
 .lx-prep .lx:not(.is-open) .lx-dim{opacity:1}
-.lx-prep .lx:not(.is-text) .lx-r{opacity:0;transform:translateY(18px)}
+.lx-prep .lx:not(.is-text) .lx-r{opacity:1;transform:none}
 .lx.is-lit:not(.is-static) .lx-sheen{animation:lxs 2.2s ease .1s 1 both}
 @keyframes lxs{0%{transform:translateX(-110%);opacity:0}30%{opacity:1}100%{transform:translateX(110%);opacity:0}}
 .lx.is-static *,.lx.is-static *::before,.lx.is-static *::after,.all-motion-paused .lx *{transition-duration:.01s!important;transition-delay:0s!important;animation:none!important}
