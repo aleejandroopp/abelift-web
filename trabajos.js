@@ -26,7 +26,8 @@ window.ABELIFT_TRABAJOS = [
   { src: 'assets/trabajos/trabajo-02/WhatsApp Image 2026-11-06 at 20.51.00.jpeg', alt: 'Detalle del proyecto' },
   { src: 'assets/trabajos/trabajo-02/WhatsApp Imwage 2026-11-06 at 20.51.00.jpeg', alt: 'Trabajo realizado por ABELIFT' },
   { src: 'assets/trabajos/trabajo-02/WhatsApp Iwwwwmage 2026-11-06 at 20.51.00.jpeg', alt: 'Vista adicional del proyecto' },
-  { src: 'assets/trabajos/trabajo-02/w.jpeg', alt: 'Detalle adicional del ascensor' }
+  { src: 'assets/trabajos/trabajo-02/w.jpeg', alt: 'Detalle adicional del ascensor' },
+  { src: 'assets/trabajos/trabajo-02/video-restauracion.mp4', tipo: 'video', alt: 'Recorrido por el acceso al ascensor', poster: 'assets/trabajos/trabajo-02/WhatsApp Image 2026-11-06 at 20.51.00.jpeg' }
 ]
 
   },
