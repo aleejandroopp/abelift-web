@@ -12,7 +12,7 @@ const PUNTOS = [{ x: 14, y: 45 }, { x: 92, y: 76 }, { x: 86, y: 33 }, { x: 50, y
     setTimeout(() => document.querySelectorAll('.in-r:not(.is-in)').forEach(el => { if (el.getBoundingClientRect().top < innerHeight) el.classList.add('is-in'); }), 1200);
   }
   const cta = document.getElementById('svLobbyCta');            // «Consultar vestíbulos» preselecciona el servicio en el formulario
-  if (cta) cta.addEventListener('click', () => { const sel = document.querySelector('#contactForm select[name="service"]'); if (sel && sel.options.length > 1) sel.selectedIndex = sel.options.length - 2; });
+  if (cta) cta.addEventListener('click', () => { const sel = document.querySelector('#contactForm select[name="service"]'); if (sel) sel.value = 'Vestíbulos'; });
   const sec = document.getElementById('restauracion'); if (!sec) return;   // restauración: puntos sobre la cabina
   const items = [...sec.querySelectorAll('.rs-item')], dots = [...sec.querySelectorAll('.rs-dot')];
   dots.forEach((d, i) => { if (PUNTOS[i]) { d.style.left = PUNTOS[i].x + '%'; d.style.top = PUNTOS[i].y + '%'; } });
@@ -24,7 +24,7 @@ const PUNTOS = [{ x: 14, y: 45 }, { x: 92, y: 76 }, { x: 86, y: 33 }, { x: 50, y
   const set = i => { cur = i; items.forEach((b, k) => b.classList.toggle('is-on', k === i)); dots.forEach((b, k) => b.classList.toggle('is-on', k === i)); };
   const pick = i => { user = true; set(i); };
   [...items, ...dots].forEach((b, n) => { const i = n % items.length; ['click', 'mouseenter', 'focus'].forEach(ev => b.addEventListener(ev, () => pick(i))); });
-  new IntersectionObserver(e => { vis = e[0].isIntersecting; }).observe(sec);
+  if ('IntersectionObserver' in window) new IntersectionObserver(e => { vis = e[0].isIntersecting; }).observe(sec);
   setInterval(() => { if (!user && vis && !reduced && !paused()) set((cur + 1) % items.length); }, 4200);
   set(0);
 })();
