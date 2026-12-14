@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://abelift.cat/</loc>
-  </url>
-  <url>
-    <loc>https://abelift.cat/configurador/index.html</loc>
-  </url>
-<url>
-  <loc>https://abelift.cat/mantenimiento/</loc>
-</url>
+  <url><loc>https://abelift.cat/</loc></url>
+  <url><loc>https://abelift.cat/mantenimiento/</loc></url>
+  <url><loc>https://abelift.cat/instalacion/</loc></url>
+  <url><loc>https://abelift.cat/modernizacion/</loc></url>
+  <url><loc>https://abelift.cat/reparacion/</loc></url>
+  <url><loc>https://abelift.cat/restauracion/</loc></url>
+  <url><loc>https://abelift.cat/inspecciones/</loc></url>
+  <url><loc>https://abelift.cat/montacargas/</loc></url>
+  <url><loc>https://abelift.cat/configurador/index.html</loc></url>
 </urlset>
