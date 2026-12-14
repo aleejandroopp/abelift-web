@@ -31,15 +31,15 @@ window.ABELIFT_TRABAJOS = [
 
   },
   {
-    publicado: false,
+    publicado: true,
     titulo: 'Instalación de ascensores en fincas pequeñas',
     categoria: 'Instalación',
     ubicacion: '',
     descripcion: 'Soluciones de instalación de ascensores en comunidades de pequeñas dimensiones, aprovechando el hueco de la escalera existente. Una opción para fincas antiguas y edificios con espacio reducido.',
     fotos: [
-      { src: 'assets/trabajos/trabajo-03/01.jpg', alt: 'Vista interior de la escalera y el ascensor en una finca de pequeñas dimensiones' },
-      { src: 'assets/trabajos/trabajo-03/02.jpg', alt: 'Entrada a la finca y vista de la zona de instalación del ascensor' },
-      { src: 'assets/trabajos/trabajo-03/03.jpg', alt: 'Detalle del ascensor integrado en el espacio de la escalera existente' }
+      { src: 'assets/trabajos/01.jpg', alt: 'Vista interior de la escalera y el ascensor en una finca de pequeñas dimensiones' },
+      { src: 'assets/trabajos/02.jpg', alt: 'Entrada a la finca y vista de la zona de instalación del ascensor' },
+      { src: 'assets/trabajos/03.jpg', alt: 'Detalle del ascensor integrado en el espacio de la escalera existente' }
     ]
   }
 ];
