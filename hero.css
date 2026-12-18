@@ -96,6 +96,10 @@
   .site-header .social-link{width:32px}
   .call-btn span{display:none}.call-btn{padding:12px;width:44px;height:44px;justify-content:center}
 }
+@media(min-width:1280px) and (max-width:1519px){
+  .call-btn span{display:inline}
+  .call-btn{width:auto;height:auto;padding:13px 15px}
+}
 @media(max-width:1200px){
   .lx{--hh:76px}
   .site-header .main-nav{background:#fff}
